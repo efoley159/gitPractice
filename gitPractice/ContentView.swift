@@ -18,6 +18,7 @@ struct ContentView: View {
             Text("This is change 1")
             Text("This is change 2")
             Text("This is change 3")
+            Text("This is my 4th and final change")
         }
         .padding()
     }
